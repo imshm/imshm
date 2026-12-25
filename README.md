@@ -15,7 +15,7 @@ The film above is my site, **[imshyam.in](https://imshyam.in)**. Go in and play.
 
 <h3><a href="https://imshyam.in/work/freight-tms"><picture><source media="(max-width: 600px)" srcset="assets/scene-team-phone.webp"><img src="assets/scene-team.webp" width="848" alt="1 team I lead right now"></picture></a></h3>
 
-**Software for freight trucking, a client project since November 2024.** Dispatchers plan loads in a web app, and drivers use a phone app. I lead the team and work in all four codebases: web app, backend, phone app and an email plugin. One result: the first piece of code the browser needs shrank **from 4.8 MB to 0.6 MB**. [Read the story](https://imshyam.in/work/freight-tms)
+**Software for freight trucking, a client project since November 2024.** Dispatchers plan loads in a web app, and drivers use a phone app. We are a team of 7 to 8 people. I lead it and work in all four codebases: web app, backend, phone app and an email plugin. One result: the first piece of code the browser needs shrank **from 4.8 MB to 0.6 MB**. [Read the story](https://imshyam.in/work/freight-tms)
 
 <h3><a href="https://imshyam.in/planet"><picture><source media="(max-width: 600px)" srcset="assets/scene-own-phone.webp"><img src="assets/scene-own.webp" width="848" alt="6 projects of my own"></picture></a></h3>
 
